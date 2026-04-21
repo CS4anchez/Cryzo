@@ -1,0 +1,6 @@
+@Timbrado.API_HostAddress = http://localhost:5156
+
+GET {{Timbrado.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

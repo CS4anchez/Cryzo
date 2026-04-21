@@ -1,0 +1,6 @@
+@Cryzo.ApiGateway_HostAddress = http://localhost:5259
+
+GET {{Cryzo.ApiGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
